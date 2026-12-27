@@ -1,0 +1,10 @@
+xcuserdata/
+*.xcuserstate
+*.xcuserdatad/
+.DS_Store
+DerivedData/
+build/
+*.xcresult
+*.xcarchive
+*.swp
+*~
